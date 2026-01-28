@@ -1,0 +1,141 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Navbar container */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 32px;
+  background: linear-gradient(180deg, #0a0a0a, #000);
+  border-bottom: 1px solid #222;
+
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  color: #00ffe1;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  text-shadow: 0 0 10px rgba(0, 255, 225, 0.6);
+}
+
+/* Nav links container */
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+/* Links */
+.nav-links a {
+  text-decoration: none;
+  color: #eaeaea;
+  font-size: 15px;
+  position: relative;
+  transition: 0.3s ease;
+  white-space: nowrap;
+}
+
+/* Neon underline */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #00ffe1;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: #00ffe1;
+}
+
+/* Subscribe button */
+.subscribe {
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1px solid #ff003c;
+  color: #ff003c !important;
+  font-weight: 600;
+  box-shadow: 0 0 8px rgba(255, 0, 60, 0.6);
+  transition: 0.3s ease;
+}
+
+.subscribe:hover {
+  background: #ff003c;
+  color: #000 !important;
+  box-shadow: 0 0 18px rgba(255, 0, 60, 0.9);
+}
+
+/* Push page content below navbar */
+body {
+  padding-top: 70px;
+}
+
+/* ===================== */
+/* 📱 Responsive Design */
+/* ===================== */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 16px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 520px) {
+  .nav-links a:not(.subscribe) {
+    display: none;
+  }
+}
+
+/* Instagram link */
+.insta {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #e1306c;
+  color: #e1306c !important;
+  box-shadow: 0 0 8px rgba(225, 48, 108, 0.6);
+  transition: 0.3s ease;
+}
+
+.insta:hover {
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+  color: #fff !important;
+  box-shadow: 0 0 18px rgba(225, 48, 108, 0.9);
+}
+
