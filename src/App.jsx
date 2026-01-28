@@ -1,4 +1,4 @@
-import Navbar from "./component/Navbar";
+import Navbar from "./component/navbar";
 import Videos from "./component/Videos";
 import ChannelHero from "./component/ChannelHero";
 
